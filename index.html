@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarbi Pyakurel | Portfolio</title>
+  <meta name="description" content="Tarbi Pyakurel, computer science student researching trustworthy and robust machine learning">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="container nav">
+      <a class="logo" href="#home">Tarbi</a>
+      <div class="menu" id="menu">
+        <ul>
+          <li><a href="#home"><i class="uil uil-estate" aria-hidden="true"></i><span>Home</span></a></li>
+          <li><a href="#about"><i class="uil uil-user" aria-hidden="true"></i><span>About</span></a></li>
+          <li><a href="#skills"><i class="uil uil-file-alt" aria-hidden="true"></i><span>Skills</span></a></li>
+          <li><a href="#research"><i class="uil uil-flask" aria-hidden="true"></i><span>Research</span></a></li>
+          <li><a href="#projects"><i class="uil uil-scenery" aria-hidden="true"></i><span>Projects</span></a></li>
+          <li><a href="#contact"><i class="uil uil-message" aria-hidden="true"></i><span>Contact</span></a></li>
+        </ul>
+      </div>
+      <button id="theme" type="button" aria-label="Switch light or dark theme"><i class="uil uil-moon" aria-hidden="true"></i></button>
+      <button id="toggle" type="button" aria-label="Open menu" aria-expanded="false"><i class="uil uil-apps" aria-hidden="true"></i></button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="container hero">
+      <div class="social">
+        <a href="https://www.linkedin.com/in/tarbi-pyakurel/" aria-label="LinkedIn"><i class="uil uil-linkedin-alt" aria-hidden="true"></i></a>
+        <a href="https://github.com/tarbipyakurel21" aria-label="GitHub"><i class="uil uil-github-alt" aria-hidden="true"></i></a>
+        <a href="mailto:tarbipyakurel21@gmail.com" aria-label="Email"><i class="uil uil-envelope" aria-hidden="true"></i></a>
+      </div>
+      <div class="intro">
+        <h1>Hi, I'm Tarbi</h1>
+        <h3>Computer Science student &amp; researcher</h3>
+        <p>Undergraduate researcher at The University of Southern Mississippi, working on trustworthy and robust machine learning.</p>
+        <a class="button" href="assets/resume.pdf" target="_blank" rel="noopener">Resume <i class="uil uil-file-alt" aria-hidden="true"></i></a>
+      </div>
+      <img class="blob" src="assets/profile.jpg" alt="Portrait of Tarbi Pyakurel" width="640" height="640">
+      <a class="scroll" href="#about"><i class="uil uil-mouse-alt" aria-hidden="true"></i> Scroll down <i class="uil uil-arrow-down" aria-hidden="true"></i></a>
+    </section>
+
+    <section id="about" class="container section">
+      <h2 class="title">About Me</h2>
+      <p class="subtitle">My introduction</p>
+      <div class="about">
+        <img src="assets/about.jpg" alt="Tarbi Pyakurel standing with arms crossed" width="640" height="800" loading="lazy">
+        <div>
+          <p>I study how machine learning models behave when the conditions they were developed and evaluated under change. My interests include trustworthy AI, robustness, AI safety, and multilingual and low-resource NLP, with healthcare as an application area. I also like building software that people actually use.</p>
+          <p>I am applying to Computer Science PhD programs for Fall 2027.</p>
+          <div class="stats">
+            <div><strong>3.90</strong><span>GPA out<br>of 4.00</span></div>
+            <div><strong>3</strong><span>Research<br>projects</span></div>
+            <div><strong>3</strong><span>Software<br>projects</span></div>
+          </div>
+          <a class="button" href="https://www.linkedin.com/in/tarbi-pyakurel/">View LinkedIn <i class="uil uil-linkedin-alt" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="container section">
+      <h2 class="title">Skills</h2>
+      <p class="subtitle">My technical toolkit</p>
+      <div class="skills">
+        <details open>
+          <summary><i class="uil uil-brackets-curly" aria-hidden="true"></i><span><strong>Languages</strong><small>What I write</small></span><i class="uil uil-angle-down arrow" aria-hidden="true"></i></summary>
+          <ul class="tags"><li>Python</li><li>Java</li><li>C++</li><li>TypeScript</li><li>SQL</li></ul>
+        </details>
+        <details>
+          <summary><i class="uil uil-server-network" aria-hidden="true"></i><span><strong>Frameworks</strong><small>What I build with</small></span><i class="uil uil-angle-down arrow" aria-hidden="true"></i></summary>
+          <ul class="tags"><li>Spring Boot</li><li>FastAPI</li><li>React</li><li>Next.js</li></ul>
+        </details>
+        <details>
+          <summary><i class="uil uil-database" aria-hidden="true"></i><span><strong>Data &amp; Infrastructure</strong><small>What I deploy on</small></span><i class="uil uil-angle-down arrow" aria-hidden="true"></i></summary>
+          <ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>Docker</li><li>Git</li><li>AWS</li><li>CI/CD</li></ul>
+        </details>
+      </div>
+    </section>
+
+    <section id="journey" class="container section">
+      <h2 class="title">Qualification</h2>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" aria-selected="true" data-tab="education"><i class="uil uil-graduation-cap" aria-hidden="true"></i> Education</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="leadership"><i class="uil uil-briefcase-alt" aria-hidden="true"></i> Leadership</button>
+      </div>
+        <ol class="timeline" id="education" role="tabpanel">
+          <li>
+            <h3>B.S. Computer Science</h3>
+            <p>University of Southern Mississippi</p>
+            <small><i class="uil uil-calendar-alt" aria-hidden="true"></i> Expected May 2027</small>
+          </li>
+          <li>
+            <h3>Minor</h3>
+            <p>Economic Data Analysis</p>
+            <small><i class="uil uil-calendar-alt" aria-hidden="true"></i> Expected May 2027</small>
+          </li>
+          <li>
+            <h3>UR2PhD</h3>
+            <p>Undergraduate research training program</p>
+            <small><i class="uil uil-calendar-alt" aria-hidden="true"></i> 2026–Present</small>
+          </li>
+        </ol>
+        <ol class="timeline" id="leadership" role="tabpanel" hidden>
+          <li>
+            <h3>Co-Lead</h3>
+            <p>Google Developer Group on Campus</p>
+            <small><i class="uil uil-calendar-alt" aria-hidden="true"></i> Feb 2026–Present</small>
+          </li>
+          <li>
+            <h3>Mathematics Learning Assistant</h3>
+            <p>University of Southern Mississippi</p>
+            <small><i class="uil uil-calendar-alt" aria-hidden="true"></i> Aug 2025–Present</small>
+          </li>
+          <li>
+            <h3>International Student Ambassador</h3>
+            <p>University of Southern Mississippi</p>
+            <small><i class="uil uil-calendar-alt" aria-hidden="true"></i> Jan 2024–Present</small>
+          </li>
+        </ol>
+    </section>
+
+    <section id="research" class="container section">
+      <h2 class="title">Research</h2>
+      <p class="subtitle">What I am investigating</p>
+      <div class="cards">
+        <article class="card">
+          <i class="uil uil-brain big" aria-hidden="true"></i>
+          <h3>EEG Model<br>Robustness</h3>
+          <button type="button" class="more" data-modal="r1">View more <i class="uil uil-arrow-right" aria-hidden="true"></i></button>
+          <dialog id="r1">
+            <form method="dialog"><button class="close" aria-label="Close"><i class="uil uil-times" aria-hidden="true"></i></button></form>
+            <h3>Robustness of EEG Foundation Models</h3>
+            <small>UR2PhD, University of Southern Mississippi · 2026–Present</small>
+            <p>Studying how EEG foundation models hold up under distribution shifts across datasets, subjects, and channel configurations, and whether test-time adaptation helps.</p>
+          </dialog>
+        </article>
+        <article class="card">
+          <i class="uil uil-comment-shield big" aria-hidden="true"></i>
+          <h3>Multilingual<br>LLM Safety</h3>
+          <button type="button" class="more" data-modal="r2">View more <i class="uil uil-arrow-right" aria-hidden="true"></i></button>
+          <dialog id="r2">
+            <form method="dialog"><button class="close" aria-label="Close"><i class="uil uil-times" aria-hidden="true"></i></button></form>
+            <h3>Multilingual LLM Safety</h3>
+            <small>Independent research · 2026–Present</small>
+            <p>Investigating jailbreak and safety behavior in large language models, with a focus on Nepali and other underrepresented languages.</p>
+          </dialog>
+        </article>
+        <article class="card">
+          <i class="uil uil-graduation-cap big" aria-hidden="true"></i>
+          <h3>Constrained<br>Reinforcement Learning</h3>
+          <button type="button" class="more" data-modal="r3">View more <i class="uil uil-arrow-right" aria-hidden="true"></i></button>
+          <dialog id="r3">
+            <form method="dialog"><button class="close" aria-label="Close"><i class="uil uil-times" aria-hidden="true"></i></button></form>
+            <h3>Constrained Reinforcement Learning for Tutoring Systems</h3>
+            <small>Undergraduate Research Assistant · Summer 2026</small>
+            <p>Helped design an adversarial environment for MC-CPO to test whether apparent student mastery can rise without real learning, and worked on reproducing the baseline results.</p>
+          </dialog>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="container section">
+      <h2 class="title">Projects</h2>
+      <p class="subtitle">Software I have built</p>
+      <div class="slider">
+        <button type="button" class="prev" aria-label="Previous project"><i class="uil uil-angle-left" aria-hidden="true"></i></button>
+        <div class="track" tabindex="0">
+          <article class="slide">
+            <div class="art"><i class="uil uil-book-open" aria-hidden="true"></i></div>
+            <div>
+              <h3>Continuing Education LMS</h3>
+              <p>A production learning platform with live Stripe payments, role-based administration, and automated certificates.</p>
+              <small>Next.js · TypeScript · PostgreSQL · Prisma · Docker</small>
+            </div>
+          </article>
+          <article class="slide">
+            <div class="art"><i class="uil uil-comments-alt" aria-hidden="true"></i></div>
+            <div>
+              <h3>QuietHelp</h3>
+              <p>An anonymous peer-support platform with real-time chat, AI-assisted support, and a rate-limited API gateway.</p>
+              <small>Next.js · Spring Boot · FastAPI · Redis · PostgreSQL · Docker</small>
+            </div>
+          </article>
+          <article class="slide">
+            <div class="art"><i class="uil uil-shopping-cart" aria-hidden="true"></i></div>
+            <div>
+              <h3>MyShop</h3>
+              <p>An e-commerce platform built as microservices, with JWT authentication and machine-learning-based recommendations.</p>
+              <small>Spring Boot · MySQL · Redis · Docker</small>
+            </div>
+          </article>
+        </div>
+        <button type="button" class="next" aria-label="Next project"><i class="uil uil-angle-right" aria-hidden="true"></i></button>
+      </div>
+      <div class="dots"></div>
+    </section>
+
+    <section class="container section">
+      <div class="banner">
+        <div>
+          <h2>Have a research opportunity?</h2>
+          <a class="button light" href="mailto:tarbipyakurel21@gmail.com">Email Me <i class="uil uil-message" aria-hidden="true"></i></a>
+        </div>
+        <img src="assets/profile.jpg" alt="" width="640" height="640" loading="lazy">
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <ul class="contact">
+        <li><i class="uil uil-envelope" aria-hidden="true"></i><div><h3>Email</h3><a href="mailto:tarbipyakurel21@gmail.com">tarbipyakurel21@gmail.com</a></div></li>
+        <li><i class="uil uil-linkedin-alt" aria-hidden="true"></i><div><h3>LinkedIn</h3><a href="https://www.linkedin.com/in/tarbi-pyakurel/">tarbi-pyakurel</a></div></li>
+        <li><i class="uil uil-map-marker" aria-hidden="true"></i><div><h3>Location</h3><span>Hattiesburg, MS</span></div></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div><h2>Tarbi</h2><p>Student &amp; researcher</p></div>
+      <p class="footer-links"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#contact">Contact</a></p>
+      <p class="footer-social">
+        <a href="https://www.linkedin.com/in/tarbi-pyakurel/" aria-label="LinkedIn"><i class="uil uil-linkedin-alt" aria-hidden="true"></i></a>
+        <a href="https://github.com/tarbipyakurel21" aria-label="GitHub"><i class="uil uil-github-alt" aria-hidden="true"></i></a>
+      </p>
+    </div>
+    <p class="copy">&copy; 2026 Tarbi Pyakurel. All rights reserved.</p>
+  </footer>
+
+  <a class="to-top" href="#home" aria-label="Back to top"><i class="uil uil-arrow-up" aria-hidden="true"></i></a>
+  <script src="script.js"></script>
+</body>
+</html>
